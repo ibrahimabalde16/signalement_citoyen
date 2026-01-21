@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "116124735673",
+    "project_id": "signalement-citoyen-e6abd",
+    "storage_bucket": "signalement-citoyen-e6abd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116124735673:android:7bfe9957545ed39f7ce368",
+        "android_client_info": {
+          "package_name": "com.example.signalement_citoyen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDua6Vd0iX6kQ_xtUBtnK-pApSwpW3wnDU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
